@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Departments - Basaveshwar Engineering College</title>
+
+<style>
+
+/* ===== GENERAL ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fb;
+    color: #333;
+}
+
+/* ===== HEADER ===== */
+header {
+    background-color: #062653;
+    color: white;
+    padding: 15px 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+}
+
+.logo h2 {
+    font-size: 22px;
+    line-height: 1.4;
+}
+
+/* ===== NAVIGATION ===== */
+nav {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 12px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    background-color: #0875db;
+}
+
+/* ===== BANNER ===== */
+.banner {
+    min-height: 220px;
+
+    background: linear-gradient(
+        90deg,
+        #062653,
+        #0875db
+    );
+
+    color: white;
+
+    display: flex;
+    align-items: center;
+
+    padding: 40px;
+}
+
+.banner h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.banner p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* ===== DEPARTMENT SECTION ===== */
+.department-section {
+    padding: 40px 30px;
+}
+
+.department-section > h2 {
+    text-align: center;
+    color: #062653;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+/* ===== GRID ===== */
+.department-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* ===== CARD ===== */
+.card {
+    background-color: white;
+    padding: 15px;
+    border-radius: 12px;
+
+    box-shadow: 0 3px 10px #cbd5e1;
+
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px #9ca3af;
+}
+
+/* ===== CARD IMAGE ===== */
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* ===== CARD CONTENT ===== */
+.content {
+    padding: 15px 5px;
+}
+
+.content h3 {
+    color: #062653;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.content p {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+/* ===== BUTTON ===== */
+.content a {
+    display: inline-block;
+
+    background-color: #062653;
+    color: white;
+
+    text-decoration: none;
+    padding: 10px 18px;
+
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.content a:hover {
+    background-color: #0875db;
+}
+
+/* ===== FEATURES ===== */
+.features {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+
+    background-color: #e3edff;
+
+    padding: 30px;
+    margin: 20px;
+
+    border-radius: 12px;
+    text-align: center;
+    gap: 25px;
+}
+
+.features div {
+    color: #062653;
+    font-size: 30px;
+}
+
+.features p {
+    font-size: 16px;
+    margin-top: 8px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: #062653;
+    color: white;
+
+    text-align: center;
+    padding: 20px;
+
+    line-height: 1.8;
+}
+
+/* ===== TABLET ===== */
+@media (max-width: 900px) {
+
+    .department-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        justify-content: center;
+    }
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 600px) {
+
+    .department-container {
+        grid-template-columns: 1fr;
+    }
+
+    .department-section {
+        padding: 25px 15px;
+    }
+
+    .banner {
+        padding: 25px;
+        min-height: 180px;
+    }
+
+    .banner h1 {
+        font-size: 30px;
+    }
+
+    .banner p {
+        font-size: 16px;
+    }
+
+    .logo h2 {
+        font-size: 18px;
+    }
+
+    nav {
+        gap: 5px;
+    }
+
+    nav a {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    .features {
+        margin: 10px;
+        padding: 20px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ===== HEADER ===== -->
+<header id="top">
+
+    <div class="logo">
+
+        <img src="logo.png"
+             alt="College Logo"
+             onerror="this.style.display='none'">
+
+        <h2>
+            Basaveshwar<br>
+            Engineering College
+        </h2>
+
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a class="active" href="departments.html">Departments</a>
+        <a href="facilities.html">Facilities</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+
+</header>
+
+
+<!-- ===== BANNER ===== -->
+<section class="banner">
+
+    <div>
+        <h1>Our Departments</h1>
+
+        <p>
+            Explore our academic departments and
+            engineering programmes.
+        </p>
+    </div>
+
+</section>
+
+
+<!-- ===== DEPARTMENTS ===== -->
+<section class="department-section" id="departments">
+
+    <h2>Explore Our Departments</h2>
+
+    <div class="department-container">
+
+        <!-- INFORMATION SCIENCE -->
+        <div class="card">
+
+            <img
+                src="https://pub-11b7012f1df548e482ac3763e2712496.r2.dev/departments/ise/hero-building.webp"
+                alt="Information Science Engineering"
+                onerror="this.src='https://placehold.co/600x400/062653/ffffff?text=Information+Science'">
+
+            <div class="content">
+
+                <h3>Information Science Engineering</h3>
+
+                <p>
+                    Learn programming, databases,
+                    artificial intelligence and modern technologies.
+                </p>
+
+                <a href="#ise-info">View More →</a>
+
+            </div>
+
+        </div>
+
+
+        <!-- MECHANICAL -->
+        <div class="card">
+
+            <img
+                src="https://pub-11b7012f1df548e482ac3763e2712496.r2.dev/departments/mechanical/hero-building.webp"
+                alt="Mechanical Engineering"
+                onerror="this.src='https://placehold.co/600x400/062653/ffffff?text=Mechanical+Engineering'">
+
+            <div class="content">
+
+                <h3>Mechanical Engineering</h3>
+
+                <p>
+                    Explore machines, manufacturing,
+                    mechanical systems and design.
+                </p>
+
+                <a href="#mechanical-info">View More →</a>
+
+            </div>
+
+        </div>
+
+
+        <!-- ELECTRONICS -->
+        <div class="card">
+
+            <img
+                src="images/ece.jpg"
+                alt="Electronics and Communication Engineering"
+                onerror="this.src='https://placehold.co/600x400/062653/ffffff?text=Electronics+and+Communication'">
+
+            <div class="content">
+
+                <h3>Electronics and Communication</h3>
+
+                <p>
+                    Study electronics, communication,
+                    circuits and embedded systems.
+                </p>
+
+                <a href="#ece-info">View More →</a>
+
+            </div>
+
+        </div>
+
+
+        <!-- CIVIL -->
+        <div class="card">
+
+            <img
+                src="images/civil.jpg"
+                alt="Civil Engineering"
+                onerror="this.src='https://placehold.co/600x400/062653/ffffff?text=Civil+Engineering'">
+
+            <div class="content">
+
+                <h3>Civil Engineering</h3>
+
+                <p>
+                    Learn construction, structures,
+                    buildings, roads and infrastructure.
+                </p>
+
+                <a href="#civil-info">View More →</a>
+
+            </div>
+
+        </div>
+
+
+        <!-- COMPUTER SCIENCE -->
+        <div class="card">
+
+            <img
+                src="images/cse.jpg"
+                alt="Computer Science Engineering"
+                onerror="this.src='https://placehold.co/600x400/062653/ffffff?text=Computer+Science'">
+
+            <div class="content">
+
+                <h3>Computer Science Engineering</h3>
+
+                <p>
+                    Build innovative solutions using
+                    software and modern technologies.
+                </p>
+
+                <a href="#cse-info">View More →</a>
+
+            </div>
+
+        </div>
+
+
+        <!-- ELECTRICAL -->
+        <div class="card">
+
+            <img
+                src="images/eee.jpg"
+                alt="Electrical Engineering"
+                onerror="this.src='https://placehold.co/600x400/062653/ffffff?text=Electrical+Engineering'">
+
+            <div class="content">
+
+                <h3>Electrical Engineering</h3>
+
+                <p>
+                    Explore electrical systems,
+                    power generation and technology.
+                </p>
+
+                <a href="#eee-info">View More →</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ===== DEPARTMENT DETAILS ===== -->
+<section class="department-section" id="department-info">
+
+    <h2>Department Information</h2>
+
+    <div class="department-container">
+
+        <div class="card" id="ise-info">
+            <div class="content">
+                <h3>Information Science Engineering</h3>
+                <p>
+                    Information Science focuses on programming,
+                    software development, databases, computer networks,
+                    AI and information technology.
+                </p>
+                <a href="#top">Back to Top ↑</a>
+            </div>
+        </div>
+
+        <div class="card" id="mechanical-info">
+            <div class="content">
+                <h3>Mechanical Engineering</h3>
+                <p>
+                    Mechanical Engineering focuses on machine design,
+                    manufacturing, thermodynamics, mechanics and
+                    industrial engineering.
+                </p>
+                <a href="#top">Back to Top ↑</a>
+            </div>
+        </div>
+
+        <div class="card" id="ece-info">
+            <div class="content">
+                <h3>Electronics and Communication</h3>
+                <p>
+                    Electronics and Communication deals with electronic
+                    circuits, communication systems, signal processing
+                    and embedded technologies.
+                </p>
+                <a href="#top">Back to Top ↑</a>
+            </div>
+        </div>
+
+        <div class="card" id="civil-info">
+            <div class="content">
+                <h3>Civil Engineering</h3>
+                <p>
+                    Civil Engineering involves building construction,
+                    structural design, transportation, environmental
+                    engineering and infrastructure.
+                </p>
+                <a href="#top">Back to Top ↑</a>
+            </div>
+        </div>
+
+        <div class="card" id="cse-info">
+            <div class="content">
+                <h3>Computer Science Engineering</h3>
+                <p>
+                    Computer Science covers programming,
+                    algorithms, software engineering, databases,
+                    operating systems and computer systems.
+                </p>
+                <a href="#top">Back to Top ↑</a>
+            </div>
+        </div>
+
+        <div class="card" id="eee-info">
+            <div class="content">
+                <h3>Electrical Engineering</h3>
+                <p>
+                    Electrical Engineering focuses on electrical
+                    machines, power systems, circuits, energy
+                    and electrical technologies.
+                </p>
+                <a href="#top">Back to Top ↑</a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ===== FEATURES ===== -->
+<section class="features">
+
+    <div>
+        👨‍🏫
+        <p>Experienced Faculty</p>
+    </div>
+
+    <div>
+        🔬
+        <p>Modern Laboratories</p>
+    </div>
+
+    <div>
+        🏆
+        <p>Academic Achievements</p>
+    </div>
+
+    <div>
+        💼
+        <p>Placement Opportunities</p>
+    </div>
+
+    <div>
+        📚
+        <p>Student Projects</p>
+    </div>
+
+</section>
+
+
+<!-- ===== FOOTER ===== -->
+<footer id="contact">
+
+    <p>
+        © 2026 Basaveshwar Engineering College, Bagalkot
+    </p>
+
+    <p>All Rights Reserved.</p>
+
+    <p>
+        <a href="#top"
+           style="color:white;text-decoration:none;">
+           Back to Top ↑
+        </a>
+    </p>
+
+</footer>
+
+</body>
+</html>

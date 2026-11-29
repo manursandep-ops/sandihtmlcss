@@ -6,56 +6,139 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <style>
-        
-       /* h1 {
-            text-width: 100%;
-            line-height: 9em;
-            color: blue;
+        .sandi {
+            width: 900px;
+            margin: 33px left;
+            font-family: times new roman;
+        }
+
+        .manur {
+            border: 2px solid rgb(12, 10, 1);
+            margin: 12px 3px;
+            padding: 12px 3px;
+            background-color: rgb(230, 228, 230)
+        }
+
+        #ise {
+            float: left;
+            width: 47%;
+        }
+
+        #cse {
+            float: right;
+            width: 47%;
+        }
+
+        #me {
+            float: left;
+            width: 46%;
+
+        }
+        #EEE {
+            float: right;
+            width: 50%;
+
+        }
+
+        .navbar {
+            background-color: #112d49;
+            padding: 20px;
+            display: flex;
+            justify-content: left;
+            gap: 30px;
+            border-radius: 6px;
+
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            ;
+            font-family: Arial;
+            padding: 10px 4px;
+            ;
+        }
+
+        .navbar a:hover {
+            background-color: orange;
+            color: black;
+            border-radius: 5px;
+        }
+
+        .main-content {
             text-align: center;
-            background-color: white;
-            background-repeat: no-repeat;
-            border-radius: 15px;
-            border-color: black;
-            border-style: solid;
-            text-align: right;
-        
-            background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4i7gvfsRD9-l7kEI2Jsq4GCqQLIug7AKbnqn5H4Xy2CMFTPI6E4v9rus&s=10');
-            */
-            .sandi {
-                width: 900px;
-                margin: 33px auto;
-                font-family: times new roman;
-            }
+            font-family: 'Times New Roman', Times, serif;
+            color: white;
+            border: 2px solid rgb(84, 109, 44);
+            background-color: rgb(30, 50, 116);
+            border-radius: 5px;
+            line-height: 50px;
+        }
 
-            .manur {
-                border: 2px solid rgb(12, 10, 1);
-                 margin: 12px 3px;
-                 padding: 12px 3px;
-                 background-color: rgb(230, 228, 230)
-            }
-            #ise{
-                float: left;
-                width: 47%;
-            }
-            #cse{
-                float: right;
-                width: 47%;
-            }
-            #me{
-                float: left;
-                width: 100%;
-                clear: both;
-            }
+        body {
+            background-color: #b2ada2;
+        }
 
+        .welcome img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .welcome p {
+            text-align: left;
+            position: absolute;
+            bottom: 20px;
+            left: 40px;
+            color: white;
+            top: 20px;
+            font-size: 18px;
+        }
+
+        .logo {
+            width: 120px;
+            height: 140px;
+            order-fit: contain;
+            float: left;
+            padding: 10px 30px
         }
     </style>
 </head>
 
 <body>
-    <h1>Basaveshwar Engineering college bagalkot </h1>
+    <main class="main-content">
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_cIrKKzTZYXB0l2mHmxCwYLBylLlYO2R_QJFkLdo2pw&s=1000"
+            alt="College Logo" class="logo">
+        <h1>Basaveshwar Engineering college bagalkot </h1>
+        <p>ESTABLISED ENGINEERING INSTITUTE</p>
+    </main>
+    <nav class="navbar">
+
+        <a href="index.html">Home</a>
+
+        <a href="about.html">About Us</a>
+
+        <a href="department.html">Departments</a>
+
+        <a href="facilities.html">Facilities</a>
+
+        <a href="contact.html">Contact Us</a>
+
+    </nav>
+    <div class="welcome">
+        <h1>Welcome to Basaveshwar Engineering College</h1>
+
+        <img src="https://qs-igauge.blr1.cdn.digitaloceanspaces.com/bg-13.jpg" alt="College Campus">
+    </div>
+
+
+
     <div class="sandi">
 
-        <div id= "ise" class="manur">
+        <div id="ise" class="manur">
             <h3>About Our College</h3>
             <p id="ISEpara" class="paragraph">
                 A premier institution dedicated to providing quality
@@ -74,17 +157,27 @@
                 and ethical values.
             </p>
         </div>
-    
 
-    <div id="me" class="manur">
-        <h3>Excellence in Education and Innovation</h3>
-        <p id="MEpara" class="paragraph">
-            The college encourages innovation, creativity,
-            research, and practical learning to prepare students
-            for successful careers and a better future.
-        </p>
-    </div>
-    </div>
+
+
+        <div id="me" class="manur">
+            <h3>Excellence in Education and Innovation</h3>
+            <p id="MEpara" class="paragraph">
+                The college encourages innovation, creativity,
+                research, and practical learning to prepare students
+                for successful careers and a better future.
+            </p>
+        </div>
+        <div id="EEE" class="manur">
+            <h3>Our Vision and Mission</h3>
+            <p id="EEEpara" class="paragraph">
+                Our college provides various facilities to support students in their education and overall development.
+                The campus includes well-equipped computer laboratories, a library with useful books and study
+                materials, hostel facilities, sports facilities and transportation services. Students can also use Wi-Fi
+                facilities for online learning and academic activities. The college also provides a canteen, auditorium
+                and other facilities to create a comfortable and supportive learning environment.
+            </p>
+        </div>
 </body>
 
 </html>

@@ -1,0 +1,218 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fb;
+}
+
+/* Header */
+header {
+    background-color: #062653;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+.logo h2 {
+    font-size: 22px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    padding: 12px;
+}
+
+nav a:hover,
+nav .active {
+    background-color: #0875db;
+    border-radius: 8px;
+}
+
+/* Banner */
+.banner {
+    height: 220px;
+    background: linear-gradient(
+        90deg,
+        #062653,
+        #0875db
+    );
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 50px;
+}
+
+.banner h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.banner p {
+    font-size: 20px;
+}
+
+/* Department Section */
+.department-section {
+    padding: 40px 30px;
+}
+
+.department-section h2 {
+    text-align: center;
+    color: #062653;
+    margin-bottom: 30px;
+    font-size: 30px;
+}
+
+/* Cards */
+.department-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    display: flex;
+    gap: 15px;
+    background-color: white;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #cbd5e1;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px #9ca3af;
+}
+
+.card img {
+    width: 45%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.content {
+    padding: 8px 0;
+}
+
+.content h3 {
+    color: #062653;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.content p {
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 18px;
+}
+
+.content a {
+    display: inline-block;
+    background-color: #062653;
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+}
+
+.content a:hover {
+    background-color: #0875db;
+}
+
+/* Features */
+.features {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #e3edff;
+    padding: 25px;
+    margin: 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.features div {
+    color: #062653;
+    font-size: 30px;
+}
+
+.features p {
+    font-size: 16px;
+    margin-top: 8px;
+}
+
+/* Footer */
+footer {
+    background-color: #062653;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    line-height: 1.8;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .department-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .department-container {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        flex-direction: column;
+    }
+
+    .card img {
+        width: 100%;
+    }
+
+    .features {
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    .banner h1 {
+        font-size: 32px;
+    }
+}

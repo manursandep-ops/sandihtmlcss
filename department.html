@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Departments - Basaveshwar Engineering College</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+/* General */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fb;
+}
+
+/* Header */
+header {
+    background-color: #062653;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+.logo h2 {
+    font-size: 22px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    padding: 12px;
+}
+
+nav a:hover,
+nav .active {
+    background-color: #0875db;
+    border-radius: 8px;
+}
+
+/* Banner */
+.banner {
+    height: 220px;
+    background: linear-gradient(
+        90deg,
+        #062653,
+        #0875db
+    );
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 50px;
+}
+
+.banner h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.banner p {
+    font-size: 20px;
+}
+
+/* Department Section */
+.department-section {
+    padding: 40px 30px;
+}
+
+.department-section h2 {
+    text-align: center;
+    color: #062653;
+    margin-bottom: 30px;
+    font-size: 30px;
+}
+
+/* Cards */
+.department-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    display: flex;
+    gap: 15px;
+    background-color: white;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #cbd5e1;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px #9ca3af;
+}
+
+.card img {
+    width: 45%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.content {
+    padding: 8px 0;
+}
+
+.content h3 {
+    color: #062653;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.content p {
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 18px;
+}
+
+.content a {
+    display: inline-block;
+    background-color: #062653;
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+}
+
+.content a:hover {
+    background-color: #0875db;
+}
+
+/* Features */
+.features {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #e3edff;
+    padding: 25px;
+    margin: 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.features div {
+    color: #062653;
+    font-size: 30px;
+}
+
+.features p {
+    font-size: 16px;
+    margin-top: 8px;
+}
+
+/* Footer */
+footer {
+    background-color: #062653;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    line-height: 1.8;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+
+    .department-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .department-container {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        flex-direction: column;
+    }
+
+    .card img {
+        width: 100%;
+    }
+
+    .features {
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    .banner h1 {
+        font-size: 32px;
+    }
+    .banner img {
+        width: 50%;
+        height: 20px;
+        float: right;
+        padding: 50px
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+
+    <div class="logo">
+        <img src="https://d107tomoq7qta0.cloudfront.net/images/universities-logos/txqgm1IBPjhAOZ28vZ60XI37LhLeEQzfwSqOe3sO.webp" alt="College Logo">
+
+        <h2>
+            Basaveshwar<br>
+            Engineering College
+        </h2>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a class="active" href="departments.html">Departments</a>
+        <a href="facilities.html">Facilities</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+
+</header>
+
+<!-- Banner -->
+<section class="banner">
+
+    <div>
+        <h1>Our Departments</h1>
+       
+
+        <p>
+            Explore our academic departments and
+            engineering programmes.
+        </p>
+    </div>
+
+</section>
+
+<!-- Department Section -->
+<section class="department-section">
+
+    <h2>Explore Our Departments</h2>
+
+    <div class="department-container">
+
+        <!-- Information Science -->
+        <div class="card">
+
+            <img src="https://pub-11b7012f1df548e482ac3763e2712496.r2.dev/departments/ise/hero-building.webp" alt="Information Science">
+
+            <div class="content">
+                <h3>Information Science Engineering</h3>
+
+                <p>
+                    Learn programming, databases,
+                    AI and modern technologies.
+                </p>
+
+                <a href="#">View More →</a>
+            </div>
+
+        </div>
+
+        <!-- Mechanical -->
+        <div class="card">
+
+            <img src="https://assets.findmycollege.com/FMC_IMAGES/1663/assets/ME.jpg" alt="Mechanical Engineering">
+
+            <div class="content">
+                <h3>Mechanical Engineering</h3>
+
+                <p>
+                    Explore machines, manufacturing
+                    and design.
+                </p>
+
+                <a href="#">View More →</a>
+            </div>
+
+        </div>
+
+        <!-- Electronics -->
+        <div class="card">
+
+            <img src="https://pub-11b7012f1df548e482ac3763e2712496.r2.dev/departments/ece/hero-building.webp" alt="Electronics">
+
+            <div class="content">
+                <h3>Electronics and Communication</h3>
+
+                <p>
+                    Study electronics, communication
+                    and embedded systems.
+                </p>
+
+                <a href="#">View More →</a>
+            </div>
+
+        </div>
+
+        <!-- Civil -->
+        <div class="card">
+
+            <img src="https://pub-11b7012f1df548e482ac3763e2712496.r2.dev/departments/civil/hero-building.webp" alt="Civil Engineering">
+
+            <div class="content">
+                <h3>Civil Engineering</h3>
+
+                <p>
+                    Learn construction, structures
+                    and infrastructure.
+                </p>
+
+                <a href="#">View More →</a>
+            </div>
+
+        </div>
+
+        <!-- Computer Science -->
+        <div class="card">
+
+            <img src="https://www.collegebatch.com/static/clg-gallery/basaveshwar-engineering-college-bagalkot-254805.webp" alt="Computer Science">
+
+            <div class="content">
+                <h3>Computer Science Engineering</h3>
+
+                <p>
+                    Build innovative solutions
+                    with modern technology.
+                </p>
+
+                <a href="#">View More →</a>
+            </div>
+
+        </div>
+
+        <!-- Electrical -->
+        <div class="card">
+
+            <img src="https://pub-11b7012f1df548e482ac3763e2712496.r2.dev/departments/eee/hero-building.webp" alt="Electrical Engineering">
+
+            <div class="content">
+                <h3>Electrical Engineering</h3>
+
+                <p>
+                    Explore electrical systems
+                    and power technology.
+                </p>
+
+                <a href="#">View More →</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Features -->
+<section class="features">
+
+    <div>
+        👨‍🏫
+        <p>Experienced Faculty</p>
+    </div>
+
+    <div>
+        🔬
+        <p>Modern Laboratories</p>
+    </div>
+
+    <div>
+        🏆
+        <p>Academic Achievements</p>
+    </div>
+
+    <div>
+        💼
+        <p>Placement Opportunities</p>
+    </div>
+
+    <div>
+        📚
+        <p>Student Projects</p>
+    </div>
+
+</section>
+
+<!-- Footer -->
+<footer>
+
+    <p>
+        © 2026 Basaveshwar Engineering College, Bagalkot
+    </p>
+
+    <p>All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>

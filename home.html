@@ -6,39 +6,41 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <style>
-        .sandi {
-            width: 900px;
-            margin: 33px left;
-            font-family: times new roman;
+        .about-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+            padding: 30px;
         }
 
-        .manur {
-            border: 2px solid rgb(12, 10, 1);
-            margin: 12px 3px;
-            padding: 12px 3px;
-            background-color: rgb(230, 228, 230)
+        .card {
+            background-color: white;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #ddd;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: 0.3s;
         }
 
-        #ise {
-            float: left;
-            width: 47%;
+        .card h2 {
+            color: #062653;
+            margin-bottom: 15px;
         }
 
-        #cse {
-            float: right;
-            width: 47%;
+        .card p {
+            color: #444;
+            line-height: 1.7;
         }
 
-        #me {
-            float: left;
-            width: 46%;
-
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
         }
-        #EEE {
-            float: right;
-            width: 50%;
 
-        }
+
+
+
+
 
         .navbar {
             background-color: #112d49;
@@ -104,6 +106,23 @@
             float: left;
             padding: 10px 30px
         }
+        .sandeep{
+            background-color: #4e74a9;
+            border-radius: 5px;
+            line-height: 4em;
+            text-align: center;
+            
+            
+
+        }
+        .topbar{
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            background-color: antiquewhite;
+            text-align: center;
+            line-height: 10em;
+            font-size: 15px;
+            
+        }
     </style>
 </head>
 
@@ -133,51 +152,52 @@
 
         <img src="https://qs-igauge.blr1.cdn.digitaloceanspaces.com/bg-13.jpg" alt="College Campus">
     </div>
+    <!-- Top Bar -->
+    <div class="topbar">
+        <h1>Welcome to Basaveshwar Engineering College</h1>
+    </div>
 
+    <!-- Header -->
+    <header class="sandeep" >
+        <h2>BEC BAGALKOT</h2>
 
+       
+    </header>
 
-    <div class="sandi">
+    <!-- Hero Section -->
+    <section class="hero">
 
-        <div id="ise" class="manur">
-            <h3>About Our College</h3>
-            <p id="ISEpara" class="paragraph">
-                A premier institution dedicated to providing quality
-                technical education and developing skilled engineers.
-                We focus on academic excellence, innovation, and
-                overall student development.
-            </p>
+        <div class="hero-content">
+            <h1>Modern Engineering</h1>
+            <h1>For Everyone</h1>
         </div>
 
-        <div id="cse" class="manur">
-            <h3>Our Vision and Mission</h3>
-            <p id="CSEpara" class="paragraph">
-                Our vision is to become a center of excellence in
-                engineering education and research. We aim to empower
-                students with technical knowledge, professional skills,
-                and ethical values.
-            </p>
+        <div class="cards">
+
+            <div class="card welcome">
+                <h3>Welcome</h3>
+                <p>Welcome to Basaveshwar Engineering
+                    College, providing quality education.</p>
+            </div>
+
+            <div class="card vision">
+                <h3>Our Vision</h3>
+                <p>To become a centre of excellence
+                    in engineering education and research.</p>
+            </div>
+
+            <div class="card mission">
+                <h3>Our Mission</h3>
+                <p>To develop skilled engineers with
+                    technical knowledge and professional skills.</p>
+            </div>
+
         </div>
+
+    </section>
 
 
 
-        <div id="me" class="manur">
-            <h3>Excellence in Education and Innovation</h3>
-            <p id="MEpara" class="paragraph">
-                The college encourages innovation, creativity,
-                research, and practical learning to prepare students
-                for successful careers and a better future.
-            </p>
-        </div>
-        <div id="EEE" class="manur">
-            <h3>Our Vision and Mission</h3>
-            <p id="EEEpara" class="paragraph">
-                Our college provides various facilities to support students in their education and overall development.
-                The campus includes well-equipped computer laboratories, a library with useful books and study
-                materials, hostel facilities, sports facilities and transportation services. Students can also use Wi-Fi
-                facilities for online learning and academic activities. The college also provides a canteen, auditorium
-                and other facilities to create a comfortable and supportive learning environment.
-            </p>
-        </div>
-</body>
+
 
 </html>
